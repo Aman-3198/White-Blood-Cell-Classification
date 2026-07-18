@@ -81,11 +81,25 @@ Evaluation also included confusion matrices and `sklearn.classification_report` 
 ## 4. System Architecture
 
 Three-tier design:
-1. **Frontend** — HTML/CSS (+ vanilla JS) drag-and-drop upload UI with a Predict button and results panel
+1. **Frontend** — Python (Flask and Tensor Flow)
 2. **Backend** — Flask REST API: receives an uploaded image, preprocesses it to match training input, runs inference, returns predicted class + confidence as JSON
 3. **Model** — the trained `.keras` file, loaded by the Flask backend for inference
 
 Sample predictions from the deployed app: Lymphocyte (78.74% confidence), Eosinophil (75.37%), Neutrophil (85.89%).
+
+## User Interface 
+Fig. 3.6: Classification Output — Lymphocyte with 78.74% confidence
+<img width="784" height="373" alt="image" src="https://github.com/user-attachments/assets/3159254d-9698-4a41-abcf-4288ec1f46b6" />
+
+Fig. 3.7: Classification Output — Eosinophil with 75.37% confidence
+<img width="776" height="380" alt="image" src="https://github.com/user-attachments/assets/c7c66243-b207-4582-97e9-1860526449b0" />
+
+Fig. 3.8: Classification Output — Neutrophil with 85.89% confidence
+<img width="772" height="383" alt="image" src="https://github.com/user-attachments/assets/64ec3305-22e5-499d-a2dc-354fad2deff4" />
+
+Blood Cell Classifier Web Application User Interface
+<img width="749" height="510" alt="image" src="https://github.com/user-attachments/assets/27c5c490-d71b-4b35-bba2-ea1922d14689" />
+
 
 ## 5. Tools & Tech Stack
 
